@@ -17,5 +17,21 @@ public class ClassA {
 
 	}
 	
+	private void tamilNadu() {
+		System.out.println("Tamil");
+
+	}
+	
+	private void kerala() {
+		System.out.println("malayalam");
+
+	}
+	
+	private void andhra() {
+		System.out.println("Telugu");
+
+	}
+	
+	
 
 }
